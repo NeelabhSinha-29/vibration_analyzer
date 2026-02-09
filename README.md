@@ -4,7 +4,7 @@ A reproducible implementation of classical condition-monitoring features for vib
 
 ## Overview
 
-This project provides a modular, engineering-focused pipeline for bearing fault detection using vibration data. It emphasizes:
+This project provides a modular, engineering-focused pipeline for bearing fault detection using vibration data. It emphasises:
 - **Modularity**: Separated concerns across `core/` (data ingestion), `features/` (signal processing), and `scripts/` (execution).
 - **Reproducibility**: Classical features with clear, interpretable outputs.
 - **Robustness**: Rolling-window anomaly detection using robust z-scores to identify bearing degradation trends.
@@ -24,9 +24,7 @@ vibration_analyzer/
 │   ├── __init__.py
 │   ├── build_features.py    # Extracts features and saves tables
 │   └── make_reports.py      # Generates plots and anomaly scores
-├── notebooks/               # Experimental Jupyter notebooks
-│   └── sandbox.ipynb        # Data exploration and prototyping
-├── reports/                 # Output directory (generated)
+├── reports/                 # Output directory (need to be generated)
 │   ├── set1_features.csv    # Feature tables (CSV format)
 │   ├── set1_features.parquet # Feature tables (Parquet format)
 │   └── set1_rms.png         # Diagnostic plots (generated)

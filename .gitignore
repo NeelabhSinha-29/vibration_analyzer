@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Data (very important for vibration project)
+data/
+raw_data/
+IMS/
+*.mat
+*.h5
+*.npy
+*.npz
+*.zip
+
+# Reports
+reports/
